@@ -1,0 +1,7 @@
+web/prototype_cam_ts/node_modules/
+web/prototype_cam_ts/.next/
+web/prototype_cam_ts/out/
+web/prototype_cam_ts/dist/
+web/prototype_cam_ts/.env
+web/prototype_cam_ts/.env.local
+.DS_Store
